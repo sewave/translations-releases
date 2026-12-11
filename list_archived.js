@@ -10286,7 +10286,7 @@ var tableData = [ {
   "name" : "Street Fighter 2010: The Final Fight",
   "altName" : "2010: Street Fighter",
   "system" : "NES",
-  "romDesc" : "Street Fighter 2010 - The Final Fight (USA).nes<br>MD5: 33205e81e0e6a50156f2f0b0fbbb427d<br>SHA1: 442445bd955e3228b4f94dff9ccddc30bcec8253<br>CRC32: 50ae9a9b<br>262160 bytes",
+  "romDesc" : "Street Fighter 2010 - The Final Fight (USA).nes<br>MD5: 7b96bd82a741ff571b3d95909ebe616b<br>SHA1: 255ebb2d7c57ac52fdf2b9476df0ab3af6ed2113<br>CRC32: 361fb3ee<br>262160 bytes",
   "genre" : "Acción / Beat 'Em Up",
   "releaseDate" : "2017/03/09",
   "gameDate" : "08 August 1990",

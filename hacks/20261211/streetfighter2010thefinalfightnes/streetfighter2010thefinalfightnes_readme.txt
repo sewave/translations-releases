@@ -25,9 +25,9 @@ Instrucciones de Parcheo
 En formato IPS, puedes usar LunarIPS o Floating IPS.
 Archivo utilizado:
 Street Fighter 2010 - The Final Fight (USA).nes
-MD5: 33205e81e0e6a50156f2f0b0fbbb427d
-SHA1: 442445bd955e3228b4f94dff9ccddc30bcec8253
-CRC32: 50ae9a9b
+MD5: 7b96bd82a741ff571b3d95909ebe616b
+SHA1: 255ebb2d7c57ac52fdf2b9476df0ab3af6ed2113
+CRC32: 361fb3ee
 262160 bytes
 
 --------
