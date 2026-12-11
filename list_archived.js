@@ -10290,14 +10290,14 @@ var tableData = [ {
   "genre" : "Acción / Beat 'Em Up",
   "releaseDate" : "2017/03/09",
   "gameDate" : "08 August 1990",
-  "version" : "2.0",
+  "version" : "2.1",
   "downloads" : "452",
   "lang" : "Spanish",
-  "path" : "hacks/20231014/streetfighter2010thefinalfightnes",
+  "path" : "hacks/20261211/streetfighter2010thefinalfightnes",
   "imagesFilenames" : [ "streetfighter2010thefinalfightnes_0.png", "streetfighter2010thefinalfightnes_1.png", "streetfighter2010thefinalfightnes_2.png", "streetfighter2010thefinalfightnes_3.png", "streetfighter2010thefinalfightnes_4.png" ],
   "readmeFilename" : "streetfighter2010thefinalfightnes_readme.txt",
   "patchFilename" : "streetfighter2010thefinalfightnes.zip",
-  "notes" : "V2.0:<br>-Traducido menú de estado en juego<br>-Traducido PRESS START y The Final Fight en el título<br>-Traducido TARGET<br>-Traducido FADEIN!<br>-Guion retraducido"
+  "notes" : "V2.0:<br>-Traducido menú de estado en juego<br>-Traducido PRESS START y The Final Fight en el título<br>-Traducido TARGET<br>-Traducido FADEIN!<br>-Guion retraducido<br>V2.1:<br>-Arreglos varios del guion"
 }, {
   "complete" : 3,
   "id" : "5139",
