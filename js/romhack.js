@@ -1,7 +1,11 @@
 function getUrlVars() {
 	var vars = {};
 	var parts = window.location.href.replace(/[?&]+([^=&]+)=([^&]*)/gi, function (m, key, value) {
-		vars[key] = value;
+		try {
+			vars[decodeURIComponent(key)] = decodeURIComponent(value.replace(/\+/g, ' '));
+		} catch (e) {
+			vars[key] = value;
+		}
 	});
 	return vars;
 }
@@ -66,6 +70,13 @@ function loadHackData(data) {
 	for (var i = 0; i < data.imagesFilenames.length; i++) {
 		images.push(data.path + '/' + data.imagesFilenames[i]);
 	}
+}
+
+function openHackModal(data) {
+	loadHackData(data);
+	$('#entryModal1').modal({
+		fadeDuration: 250
+	});
 }
 
 function documentReady() {
@@ -165,14 +176,15 @@ function documentReady() {
 	});
 	var table = $('#translations').DataTable();
 	$('#translations tbody').on('click', 'a.view', function () {
-		loadHackData(table.row(this.parentNode).data());
-		$('#entryModal1').modal({
-			fadeDuration: 250
-		});
+		openHackModal(table.row(this.parentNode).data());
 	});
 	var search = getUrlParam('search', '')
 	if (search != '') {
 		table.search(search.replaceAll(',', ' ')).draw();
+		var filteredRows = table.rows({ search: 'applied' });
+		if (filteredRows.count() === 1) {
+			openHackModal(filteredRows.data()[0]);
+		}
 	}
 	$("#hackGallery, #hackImageTitle").click(function () {
 		Fresco.show(images, {
